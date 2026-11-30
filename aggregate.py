@@ -24,8 +24,8 @@ print(by_region)
 
 import matplotlib.pyplot as plt  # pyright: ignore[reportMissingModuleSource]
 plt.figure(figsize=(10, 5))
-plt.bar(df['region'], df['revenue'],
-        color='fbbf24')
+plt.bar(by_region['region'], by_region['revenue'],
+        color='#006747')
 plt.title("Total Revenue by Region")
 plt.ylabel('Revenue ($)')
 plt.xlabel('Region')
